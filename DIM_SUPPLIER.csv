@@ -1,0 +1,91 @@
+SUPPLIER_KEY,SUPPLIER_ID,SUPPLIER_NAME,COUNTRY,REGION,CITY,CONTACT_EMAIL,LEAD_TIME_DAYS,RELIABILITY_SCORE,CONTRACT_TYPE,PAYMENT_TERMS,RATING
+1,SUP001,Supplier A1 Global Ltd,Australia,APJ,Perth,procurement@supplier1.com,6,56.8,Quarterly,Net 45,C
+2,SUP002,Supplier B1 Global Ltd,Australia,APJ,Sydney,procurement@supplier2.com,20,70.2,Annual,Net 30,D
+3,SUP003,Supplier C1 Global Ltd,USA,NAM,Chicago,procurement@supplier3.com,3,80.2,Quarterly,Net 60,B
+4,SUP004,Supplier D1 Global Ltd,India,APJ,Mumbai,procurement@supplier4.com,11,72.9,Long-Term,Net 45,B
+5,SUP005,Supplier E1 Global Ltd,Singapore,APJ,Tampines,procurement@supplier5.com,5,72.2,Spot,Net 15,A
+6,SUP006,Supplier F1 Global Ltd,UAE,EMEA,Sharjah,procurement@supplier6.com,17,55.7,Annual,Net 15,B
+7,SUP007,Supplier G1 Global Ltd,UAE,EMEA,Ajman,procurement@supplier7.com,12,73.2,Spot,Net 60,D
+8,SUP008,Supplier H1 Global Ltd,Canada,NAM,Vancouver,procurement@supplier8.com,32,55.2,Long-Term,Net 30,D
+9,SUP009,Supplier I1 Global Ltd,Germany,EMEA,Cologne,procurement@supplier9.com,14,98.3,Long-Term,Net 30,D
+10,SUP010,Supplier J1 Global Ltd,India,APJ,Pune,procurement@supplier10.com,20,83.3,Spot,Net 30,A
+11,SUP011,Supplier K1 Global Ltd,UK,EMEA,Leeds,procurement@supplier11.com,11,89.9,Quarterly,Net 60,B
+12,SUP012,Supplier L1 Global Ltd,India,APJ,Pune,procurement@supplier12.com,10,55.1,Quarterly,Net 30,C
+13,SUP013,Supplier M1 Global Ltd,Singapore,APJ,Singapore City,procurement@supplier13.com,16,97.4,Annual,Net 30,A
+14,SUP014,Supplier N1 Global Ltd,India,APJ,Pune,procurement@supplier14.com,7,80.0,Spot,Net 45,A
+15,SUP015,Supplier O1 Global Ltd,USA,NAM,Chicago,procurement@supplier15.com,34,77.1,Quarterly,Net 60,B
+16,SUP016,Supplier P1 Global Ltd,Australia,APJ,Sydney,procurement@supplier16.com,33,87.7,Annual,Net 45,A
+17,SUP017,Supplier Q1 Global Ltd,UAE,EMEA,Dubai,procurement@supplier17.com,1,99.2,Annual,Net 60,A
+18,SUP018,Supplier R1 Global Ltd,UAE,EMEA,Dubai,procurement@supplier18.com,10,76.6,Long-Term,Net 45,B
+19,SUP019,Supplier S1 Global Ltd,India,APJ,Hyderabad,procurement@supplier19.com,4,80.8,Spot,Net 15,B
+20,SUP020,Supplier T1 Global Ltd,Germany,EMEA,Berlin,procurement@supplier20.com,12,90.5,Annual,Net 45,B
+21,SUP021,Supplier U1 Global Ltd,Singapore,APJ,Singapore City,procurement@supplier21.com,31,66.2,Long-Term,Net 45,A
+22,SUP022,Supplier V1 Global Ltd,USA,NAM,New York,procurement@supplier22.com,13,94.3,Annual,Net 30,A
+23,SUP023,Supplier W1 Global Ltd,USA,NAM,Chicago,procurement@supplier23.com,15,71.9,Long-Term,Net 60,D
+24,SUP024,Supplier X1 Global Ltd,Australia,APJ,Adelaide,procurement@supplier24.com,22,56.0,Annual,Net 60,C
+25,SUP025,Supplier Y1 Global Ltd,USA,NAM,Chicago,procurement@supplier25.com,30,75.0,Annual,Net 45,B
+26,SUP026,Supplier Z1 Global Ltd,Singapore,APJ,Tampines,procurement@supplier26.com,22,56.0,Long-Term,Net 45,B
+27,SUP027,Supplier A2 Global Ltd,Germany,EMEA,Frankfurt,procurement@supplier27.com,10,99.9,Quarterly,Net 45,A
+28,SUP028,Supplier B2 Global Ltd,Germany,EMEA,Frankfurt,procurement@supplier28.com,2,71.9,Annual,Net 45,B
+29,SUP029,Supplier C2 Global Ltd,Canada,NAM,Edmonton,procurement@supplier29.com,17,62.6,Annual,Net 60,B
+30,SUP030,Supplier D2 Global Ltd,Germany,EMEA,Frankfurt,procurement@supplier30.com,2,77.1,Annual,Net 15,C
+31,SUP031,Supplier E2 Global Ltd,UK,EMEA,Bristol,procurement@supplier31.com,7,57.4,Long-Term,Net 60,B
+32,SUP032,Supplier F2 Global Ltd,UK,EMEA,Manchester,procurement@supplier32.com,29,75.6,Quarterly,Net 15,B
+33,SUP033,Supplier G2 Global Ltd,UK,EMEA,Manchester,procurement@supplier33.com,21,74.6,Spot,Net 15,A
+34,SUP034,Supplier H2 Global Ltd,Singapore,APJ,Singapore City,procurement@supplier34.com,15,76.1,Long-Term,Net 15,B
+35,SUP035,Supplier I2 Global Ltd,Germany,EMEA,Munich,procurement@supplier35.com,15,94.6,Annual,Net 15,B
+36,SUP036,Supplier J2 Global Ltd,India,APJ,Hyderabad,procurement@supplier36.com,24,88.9,Quarterly,Net 45,B
+37,SUP037,Supplier K2 Global Ltd,UK,EMEA,Glasgow,procurement@supplier37.com,31,67.5,Long-Term,Net 30,A
+38,SUP038,Supplier L2 Global Ltd,UK,EMEA,Manchester,procurement@supplier38.com,17,72.5,Quarterly,Net 45,B
+39,SUP039,Supplier M2 Global Ltd,UK,EMEA,Manchester,procurement@supplier39.com,3,63.9,Quarterly,Net 45,C
+40,SUP040,Supplier N2 Global Ltd,India,APJ,Chennai,procurement@supplier40.com,31,84.2,Spot,Net 45,B
+41,SUP041,Supplier O2 Global Ltd,Singapore,APJ,Jurong,procurement@supplier41.com,18,89.5,Quarterly,Net 30,A
+42,SUP042,Supplier P2 Global Ltd,Canada,NAM,Vancouver,procurement@supplier42.com,30,82.9,Long-Term,Net 30,B
+43,SUP043,Supplier Q2 Global Ltd,USA,NAM,Phoenix,procurement@supplier43.com,26,87.4,Annual,Net 45,D
+44,SUP044,Supplier R2 Global Ltd,Germany,EMEA,Hamburg,procurement@supplier44.com,6,85.3,Annual,Net 15,B
+45,SUP045,Supplier S2 Global Ltd,UAE,EMEA,Abu Dhabi,procurement@supplier45.com,11,79.4,Spot,Net 30,A
+46,SUP046,Supplier T2 Global Ltd,India,APJ,Mumbai,procurement@supplier46.com,24,67.0,Annual,Net 45,D
+47,SUP047,Supplier U2 Global Ltd,USA,NAM,Phoenix,procurement@supplier47.com,33,77.4,Annual,Net 30,A
+48,SUP048,Supplier V2 Global Ltd,Canada,NAM,Ottawa,procurement@supplier48.com,29,74.3,Quarterly,Net 15,A
+49,SUP049,Supplier W2 Global Ltd,India,APJ,Mumbai,procurement@supplier49.com,16,87.9,Long-Term,Net 45,C
+50,SUP050,Supplier X2 Global Ltd,UK,EMEA,Bristol,procurement@supplier50.com,29,84.2,Spot,Net 60,A
+51,SUP051,Supplier Y2 Global Ltd,UK,EMEA,Glasgow,procurement@supplier51.com,34,64.5,Spot,Net 60,C
+52,SUP052,Supplier Z2 Global Ltd,Singapore,APJ,Jurong,procurement@supplier52.com,28,68.9,Annual,Net 60,B
+53,SUP053,Supplier A3 Global Ltd,UAE,EMEA,Sharjah,procurement@supplier53.com,15,56.3,Quarterly,Net 60,D
+54,SUP054,Supplier B3 Global Ltd,UK,EMEA,Leeds,procurement@supplier54.com,11,81.8,Annual,Net 15,A
+55,SUP055,Supplier C3 Global Ltd,USA,NAM,Dallas,procurement@supplier55.com,22,84.5,Long-Term,Net 60,C
+56,SUP056,Supplier D3 Global Ltd,USA,NAM,Los Angeles,procurement@supplier56.com,25,58.8,Quarterly,Net 60,A
+57,SUP057,Supplier E3 Global Ltd,Australia,APJ,Melbourne,procurement@supplier57.com,24,56.3,Quarterly,Net 15,B
+58,SUP058,Supplier F3 Global Ltd,India,APJ,Mumbai,procurement@supplier58.com,14,82.9,Spot,Net 15,D
+59,SUP059,Supplier G3 Global Ltd,UK,EMEA,Birmingham,procurement@supplier59.com,24,88.4,Quarterly,Net 30,C
+60,SUP060,Supplier H3 Global Ltd,UK,EMEA,Birmingham,procurement@supplier60.com,21,75.4,Long-Term,Net 30,A
+61,SUP061,Supplier I3 Global Ltd,Canada,NAM,Ottawa,procurement@supplier61.com,29,79.2,Annual,Net 15,C
+62,SUP062,Supplier J3 Global Ltd,Germany,EMEA,Frankfurt,procurement@supplier62.com,23,68.1,Spot,Net 45,C
+63,SUP063,Supplier K3 Global Ltd,UAE,EMEA,Sharjah,procurement@supplier63.com,18,82.9,Annual,Net 45,D
+64,SUP064,Supplier L3 Global Ltd,UK,EMEA,Glasgow,procurement@supplier64.com,33,56.1,Quarterly,Net 45,B
+65,SUP065,Supplier M3 Global Ltd,UAE,EMEA,Sharjah,procurement@supplier65.com,18,87.7,Quarterly,Net 45,C
+66,SUP066,Supplier N3 Global Ltd,Germany,EMEA,Berlin,procurement@supplier66.com,26,58.4,Quarterly,Net 30,B
+67,SUP067,Supplier O3 Global Ltd,Australia,APJ,Canberra,procurement@supplier67.com,30,55.6,Spot,Net 60,B
+68,SUP068,Supplier P3 Global Ltd,UAE,EMEA,Ajman,procurement@supplier68.com,26,79.0,Annual,Net 45,C
+69,SUP069,Supplier Q3 Global Ltd,Germany,EMEA,Munich,procurement@supplier69.com,2,89.3,Spot,Net 15,B
+70,SUP070,Supplier R3 Global Ltd,UAE,EMEA,Dubai,procurement@supplier70.com,4,98.2,Quarterly,Net 45,B
+71,SUP071,Supplier S3 Global Ltd,Australia,APJ,Melbourne,procurement@supplier71.com,25,55.3,Spot,Net 30,A
+72,SUP072,Supplier T3 Global Ltd,Australia,APJ,Adelaide,procurement@supplier72.com,33,91.4,Spot,Net 30,A
+73,SUP073,Supplier U3 Global Ltd,India,APJ,Pune,procurement@supplier73.com,11,79.7,Spot,Net 30,D
+74,SUP074,Supplier V3 Global Ltd,USA,NAM,Houston,procurement@supplier74.com,22,67.5,Long-Term,Net 45,D
+75,SUP075,Supplier W3 Global Ltd,India,APJ,Delhi,procurement@supplier75.com,3,87.6,Annual,Net 45,A
+76,SUP076,Supplier X3 Global Ltd,Germany,EMEA,Cologne,procurement@supplier76.com,5,92.0,Spot,Net 15,B
+77,SUP077,Supplier Y3 Global Ltd,Canada,NAM,Calgary,procurement@supplier77.com,2,59.4,Annual,Net 30,A
+78,SUP078,Supplier Z3 Global Ltd,Canada,NAM,Calgary,procurement@supplier78.com,10,94.4,Spot,Net 30,A
+79,SUP079,Supplier A4 Global Ltd,USA,NAM,Phoenix,procurement@supplier79.com,2,95.8,Spot,Net 30,D
+80,SUP080,Supplier B4 Global Ltd,India,APJ,Delhi,procurement@supplier80.com,31,82.5,Annual,Net 45,A
+81,SUP081,Supplier C4 Global Ltd,Australia,APJ,Melbourne,procurement@supplier81.com,13,75.1,Spot,Net 45,B
+82,SUP082,Supplier D4 Global Ltd,USA,NAM,Los Angeles,procurement@supplier82.com,16,66.1,Quarterly,Net 60,B
+83,SUP083,Supplier E4 Global Ltd,Canada,NAM,Vancouver,procurement@supplier83.com,9,82.0,Spot,Net 15,A
+84,SUP084,Supplier F4 Global Ltd,India,APJ,Mumbai,procurement@supplier84.com,23,82.5,Annual,Net 60,B
+85,SUP085,Supplier G4 Global Ltd,Australia,APJ,Adelaide,procurement@supplier85.com,16,82.5,Spot,Net 30,A
+86,SUP086,Supplier H4 Global Ltd,India,APJ,Chennai,procurement@supplier86.com,11,55.8,Quarterly,Net 60,A
+87,SUP087,Supplier I4 Global Ltd,India,APJ,Pune,procurement@supplier87.com,4,86.7,Annual,Net 60,A
+88,SUP088,Supplier J4 Global Ltd,Canada,NAM,Montreal,procurement@supplier88.com,24,87.0,Long-Term,Net 30,B
+89,SUP089,Supplier K4 Global Ltd,Germany,EMEA,Stuttgart,procurement@supplier89.com,1,90.1,Quarterly,Net 60,C
+90,SUP090,Supplier L4 Global Ltd,Germany,EMEA,Frankfurt,procurement@supplier90.com,24,61.8,Spot,Net 30,B

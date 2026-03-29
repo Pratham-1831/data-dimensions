@@ -1,0 +1,71 @@
+LOCATION_KEY,LOCATION_ID,LOCATION_NAME,WAREHOUSE_TYPE,COUNTRY,REGION,CITY,CAPACITY_SQFT,LATITUDE,LONGITUDE,IS_ACTIVE,ESTABLISHED_YEAR
+1,LOC001,Dubai Distribution Hub,Distribution Hub,UAE,EMEA,Ajman,25518,59.825,98.97,YES,2006
+2,LOC002,Mumbai Cold Storage,Cross-Dock Facility,India,APJ,Chennai,10747,-16.2731,42.1766,YES,2021
+3,LOC003,New York Regional Depot,Regional Depot,USA,NAM,Dallas,84834,-27.1988,73.8046,YES,2008
+4,LOC004,Dubai Regional Depot,Distribution Hub,UAE,EMEA,Sharjah,116674,-27.1332,-45.0354,NO,2005
+5,LOC005,Singapore City Central Warehouse,Cross-Dock Facility,Singapore,APJ,Tampines,17005,-14.04,-30.8816,YES,2007
+6,LOC006,Dubai Central Warehouse,Cross-Dock Facility,UAE,EMEA,Ajman,110146,17.9091,-31.5545,NO,2008
+7,LOC007,Singapore City Distribution Hub,Cold Storage,Singapore,APJ,Singapore City,71528,-31.4996,70.3034,YES,2009
+8,LOC008,New York Central Warehouse,Cross-Dock Facility,USA,NAM,Houston,108739,-9.976,52.759,YES,2011
+9,LOC009,London Regional Depot,Regional Depot,UK,EMEA,Birmingham,115626,10.3585,-116.5977,YES,2006
+10,LOC010,Dubai Distribution Hub,Regional Depot,UAE,EMEA,Dubai,26209,-4.7607,-56.9988,YES,2009
+11,LOC011,Toronto Cold Storage,Central Warehouse,Canada,NAM,Vancouver,62329,1.6073,-88.1443,YES,2010
+12,LOC012,Sydney Cross-Dock Facility,Central Warehouse,Australia,APJ,Melbourne,7849,49.7502,99.0549,YES,2012
+13,LOC013,Mumbai Central Warehouse,Central Warehouse,India,APJ,Delhi,61750,-6.6647,-55.1848,YES,2018
+14,LOC014,New York Distribution Hub,Distribution Hub,USA,NAM,Houston,21121,25.0306,-43.8098,YES,2010
+15,LOC015,Mumbai Cold Storage,Regional Depot,India,APJ,Delhi,78308,-3.675,133.8889,YES,2014
+16,LOC016,London Distribution Hub,Cold Storage,UK,EMEA,London,13439,35.0565,23.8202,YES,2016
+17,LOC017,Singapore City Cross-Dock Facility,Cold Storage,Singapore,APJ,Jurong,21378,-8.3564,110.0051,NO,2008
+18,LOC018,Sydney Cold Storage,Regional Depot,Australia,APJ,Brisbane,116656,56.4112,-89.2606,YES,2011
+19,LOC019,Berlin Central Warehouse,Distribution Hub,Germany,EMEA,Berlin,88528,-16.322,37.1962,YES,2020
+20,LOC020,Berlin Cross-Dock Facility,Cross-Dock Facility,Germany,EMEA,Berlin,22679,-36.8273,57.6921,YES,2021
+21,LOC021,Berlin Cross-Dock Facility,Central Warehouse,Germany,EMEA,Stuttgart,42249,1.1898,32.6368,YES,2018
+22,LOC022,Dubai Central Warehouse,Distribution Hub,UAE,EMEA,Sharjah,46783,54.5524,-67.4195,YES,2005
+23,LOC023,Mumbai Central Warehouse,Cold Storage,India,APJ,Pune,41424,46.1979,-81.6553,YES,2014
+24,LOC024,Berlin Central Warehouse,Central Warehouse,Germany,EMEA,Frankfurt,37421,54.4481,77.6318,YES,2017
+25,LOC025,Dubai Cross-Dock Facility,Cross-Dock Facility,UAE,EMEA,Sharjah,108523,45.1216,-76.5125,YES,2005
+26,LOC026,London Regional Depot,Regional Depot,UK,EMEA,London,119555,52.3647,101.3981,YES,2021
+27,LOC027,Mumbai Cross-Dock Facility,Central Warehouse,India,APJ,Delhi,43154,23.4275,42.0807,NO,2009
+28,LOC028,Singapore City Cross-Dock Facility,Distribution Hub,Singapore,APJ,Jurong,47178,-17.7294,-109.0627,YES,2011
+29,LOC029,Toronto Cross-Dock Facility,Regional Depot,Canada,NAM,Ottawa,113771,-24.8731,114.8112,YES,2013
+30,LOC030,Sydney Cold Storage,Cold Storage,Australia,APJ,Sydney,33673,23.1834,-48.0324,YES,2007
+31,LOC031,New York Central Warehouse,Cross-Dock Facility,USA,NAM,Dallas,6862,-18.079,85.1548,YES,2020
+32,LOC032,Toronto Distribution Hub,Cross-Dock Facility,Canada,NAM,Ottawa,81840,47.5429,89.8692,YES,2017
+33,LOC033,Singapore City Distribution Hub,Regional Depot,Singapore,APJ,Tampines,15765,-30.8155,3.7465,YES,2020
+34,LOC034,Mumbai Cold Storage,Regional Depot,India,APJ,Pune,30693,7.4252,62.5282,YES,2007
+35,LOC035,Toronto Central Warehouse,Regional Depot,Canada,NAM,Vancouver,102589,34.7292,-72.6471,YES,2009
+36,LOC036,Dubai Regional Depot,Distribution Hub,UAE,EMEA,Abu Dhabi,62593,29.2695,103.9157,YES,2009
+37,LOC037,Sydney Regional Depot,Central Warehouse,Australia,APJ,Canberra,47784,26.4047,-80.9472,YES,2021
+38,LOC038,Toronto Regional Depot,Central Warehouse,Canada,NAM,Montreal,82373,7.523,67.0986,YES,2020
+39,LOC039,Dubai Regional Depot,Distribution Hub,UAE,EMEA,Ajman,100841,36.6231,6.954,YES,2005
+40,LOC040,Dubai Cross-Dock Facility,Cross-Dock Facility,UAE,EMEA,Dubai,48640,-6.1027,81.2239,YES,2007
+41,LOC041,Singapore City Central Warehouse,Distribution Hub,Singapore,APJ,Jurong,14845,56.9262,1.6041,YES,2007
+42,LOC042,London Cold Storage,Regional Depot,UK,EMEA,London,85278,-18.3071,64.4925,YES,2012
+43,LOC043,Mumbai Cold Storage,Distribution Hub,India,APJ,Hyderabad,76627,57.7706,-50.5877,NO,2017
+44,LOC044,Toronto Regional Depot,Cold Storage,Canada,NAM,Calgary,61706,-1.1468,-20.8807,YES,2007
+45,LOC045,Mumbai Cold Storage,Cross-Dock Facility,India,APJ,Pune,117689,-7.3296,-58.8744,NO,2017
+46,LOC046,Dubai Cross-Dock Facility,Central Warehouse,UAE,EMEA,Sharjah,55152,-17.7788,54.8337,YES,2006
+47,LOC047,Mumbai Distribution Hub,Cold Storage,India,APJ,Bangalore,27306,52.5945,-81.5397,YES,2005
+48,LOC048,Mumbai Distribution Hub,Regional Depot,India,APJ,Hyderabad,63646,35.0937,-9.3555,YES,2017
+49,LOC049,Berlin Central Warehouse,Cold Storage,Germany,EMEA,Berlin,106694,-8.6811,-45.9057,YES,2011
+50,LOC050,Singapore City Cold Storage,Cold Storage,Singapore,APJ,Tampines,112834,41.0079,-42.2938,YES,2010
+51,LOC051,Toronto Cold Storage,Cold Storage,Canada,NAM,Calgary,33857,31.16,-108.8511,YES,2008
+52,LOC052,Mumbai Regional Depot,Distribution Hub,India,APJ,Hyderabad,63789,15.745,109.0339,YES,2015
+53,LOC053,Sydney Cross-Dock Facility,Central Warehouse,Australia,APJ,Melbourne,95003,24.6693,3.8651,YES,2009
+54,LOC054,Dubai Cold Storage,Cross-Dock Facility,UAE,EMEA,Sharjah,64831,34.6639,-71.7136,YES,2007
+55,LOC055,Berlin Cold Storage,Central Warehouse,Germany,EMEA,Hamburg,45391,58.9952,79.7832,YES,2016
+56,LOC056,London Regional Depot,Central Warehouse,UK,EMEA,Birmingham,55638,11.01,7.222,YES,2020
+57,LOC057,Sydney Cold Storage,Regional Depot,Australia,APJ,Melbourne,28136,47.4419,-9.8245,YES,2010
+58,LOC058,Mumbai Cold Storage,Cold Storage,India,APJ,Pune,101224,3.3421,51.3166,YES,2015
+59,LOC059,New York Cross-Dock Facility,Central Warehouse,USA,NAM,Dallas,82469,-9.6146,-61.3327,NO,2021
+60,LOC060,Dubai Central Warehouse,Regional Depot,UAE,EMEA,Ajman,113887,49.7477,-91.3875,YES,2012
+61,LOC061,New York Distribution Hub,Regional Depot,USA,NAM,Los Angeles,19991,34.5337,-92.869,YES,2009
+62,LOC062,Dubai Central Warehouse,Central Warehouse,UAE,EMEA,Dubai,57211,-28.2435,72.7973,NO,2020
+63,LOC063,Sydney Regional Depot,Cross-Dock Facility,Australia,APJ,Adelaide,115642,-22.8009,12.4661,YES,2018
+64,LOC064,Sydney Cold Storage,Cross-Dock Facility,Australia,APJ,Melbourne,42706,5.8453,1.6538,YES,2021
+65,LOC065,Sydney Regional Depot,Cold Storage,Australia,APJ,Brisbane,8666,-0.6939,9.8355,YES,2008
+66,LOC066,Mumbai Cross-Dock Facility,Cold Storage,India,APJ,Hyderabad,113116,-3.7737,-33.3273,YES,2019
+67,LOC067,Berlin Cross-Dock Facility,Distribution Hub,Germany,EMEA,Hamburg,20194,-29.9368,-101.1929,YES,2014
+68,LOC068,Berlin Central Warehouse,Central Warehouse,Germany,EMEA,Hamburg,7118,-24.1936,-22.5775,YES,2012
+69,LOC069,Sydney Central Warehouse,Cross-Dock Facility,Australia,APJ,Perth,83182,-33.9793,-2.2913,NO,2013
+70,LOC070,Sydney Central Warehouse,Central Warehouse,Australia,APJ,Sydney,5531,-12.4871,-81.0603,YES,2008
